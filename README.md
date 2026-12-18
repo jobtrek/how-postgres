@@ -12,6 +12,8 @@ the official documentation.
 
 ## Setup
 
+> **Upgrading from PostgreSQL 18?** PostgreSQL 19 cannot use the existing data directory directly. If you need your data, back it up while still running PostgreSQL 18 and follow the [PostgreSQL upgrade guide](https://www.postgresql.org/docs/19/upgrading.html) before switching versions.
+
 ```shell
 # Clone the repository
 git clone git@github.com:jobtrek/how-postgres.git
@@ -23,7 +25,7 @@ docker compose up -d
 docker compose down
 ```
 
-This docker compose provides a PostgreSQL 18 database with a `postgres`, `password` password and a `training_db` database. The database is accessible on the default port `5432`.
+This docker compose provides a PostgreSQL 19 database with a `postgres`, `password` password and a `training_db` database. The database is accessible on the default port `5432`.
 
 There is also a container with the [pgAdmin](https://www.pgadmin.org/) tool available on [localhost:8080](http://localhost:8080). PgAdmin is a web interface to manage PostgreSQL databases.
 
